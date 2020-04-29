@@ -1,0 +1,1 @@
+Oauth2orize is a great library that was featured on passportjs.orgn. However, It's not easy to get the its main idea, key development cycle. 
