@@ -1,4 +1,4 @@
-Oauth2orize is a great library that was featured on [passporjs.org](http://www.passportjs.org/docs/oauth2-api/#issuing-tokens). However, It's not easy to get its main idea, key development cycle.
+Oauth2orize is a great library that was featured on [passporjs.org](http://www.passportjs.org/docs/oauth2-api/#issuing-tokens). However, It's not easy to get its main idea, key development cycle just by reading its documentation. That's why I created this Wiki to document how I learn to use this library.
 
 ## Important concepts 
 1. The purpose of OAuth2
