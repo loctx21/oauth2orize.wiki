@@ -6,6 +6,7 @@
 |         |                                  |               |
 +---------+                                  +---------------+
 
+
 There is no Authorization Request in this flow. The authorization server will do the authentication instead. 
 
 This way, the client will make a single POST request to the token endpoint with client_secret, client_id int its body x-www-form-urlencoded params.
