@@ -1,3 +1,4 @@
+```
 +---------+                                  +---------------+
 |         |                                  |               |
 |         |>--(A)- Client Authentication --->| Authorization |
@@ -5,7 +6,7 @@
 |         |<--(B)---- Access Token ---------<|               |
 |         |                                  |               |
 +---------+                                  +---------------+
-
+```
 
 There is no Authorization Request in this flow. The authorization server will do the authentication instead. 
 
